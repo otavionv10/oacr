@@ -303,3 +303,7 @@ A pasta `templates/` contém arquivos prontos para copiar e adaptar:
 ## Licença
 
 MIT — use, adapte e compartilhe.
+
+## Licença
+
+Este projeto é distribuído sob a licença MIT. Veja o arquivo LICENSE.
